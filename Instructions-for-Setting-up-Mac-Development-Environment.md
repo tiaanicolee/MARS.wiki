@@ -10,15 +10,20 @@ In your terminal, you will need to enter the command:
   
 This will create a new folder in your current directory with the name "MARS" and initialize the repo.  
 ### 3. You will now need to link MARS native to MARS client ###
-In your terminal, you will need to change directories into 'mars-native' within the 'MARS' folder. If you cloned the repo into your root directory, then you should be able to enter this command from the root:  
+In your terminal, you will need to change directories into 'mars-client' within the 'MARS' folder. If you cloned the repo into your root directory, then you should be able to enter this command from the root:  
   
-'cd MARS/mars-native'  
+'cd MARS/mars-client'  
   
 You can now run the command:  
   
-'sudo link ../mars-client'  
+'sudo npm link'  
   
 and then you will need to enter your password.  
+Now you need to change directories into mars-native and link the packages with these commands:  
+  
+'cd ../mars-native'  
+  
+'npm link mars-client'  
 ### 4. You can now run mars-native, which will open Electron for development. ###
 To run mars-native, make sure you are in the 'MARS/mars-native' directory. Then you can run the next command to open the native application:  
   

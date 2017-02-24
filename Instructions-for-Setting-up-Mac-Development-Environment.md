@@ -4,7 +4,10 @@ In order to set up MARS for developing on a Mac computer, please follow these se
 ### 2. If you do not have the MARS repo set up on your local machine, you will need to follow the instructions below. Otherwise, fetch any new code from the upstream with '$ git fetch upstream' ###
 To set up your MARS repo, navigate to the [MARS Github page](https://github.com/CIRDLES/MARS), and you will want to fork the project into your repositories by pushing the "Fork" button.  
 If you don't already have git installed, then you can follow these instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).  
-In your terminal, you will need to enter '$ git clone https://github.com/YOURUSERNAME/MARS.git' and press enter.  
+In your terminal, you will need to enter  
+  
+'$ git clone https://github.com/YOURUSERNAME/MARS.git' and press enter.  
+  
 This will create a new folder in your current directory with the name "MARS" and initialize the repo.  
 ### 3. You will now need to link MARS native to MARS client ###
 In your terminal, you will need to change directories into 'mars-native' within the 'MARS' folder. If you clones the repo into your root directory, then you should be able to enter this command from the root: '$ cd MARS/mars-native'. You can now run the command: '$ sudo link ../mars-client', and then you will need to enter your password.  

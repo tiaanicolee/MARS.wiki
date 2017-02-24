@@ -1,4 +1,4 @@
-To set up MARS for developing on a Mac computer, please follow these set of instructions to set up the development environment. Since the project uses React and Redux, I suggest downloading the React and Redux Add-on developer tools through the Chrome browser, but they are not necessary for development.    
+To set up MARS for developing on a Mac computer, please follow these set of instructions for the development environment. Since the project uses React and Redux, I suggest downloading the React and Redux Add-on developer tools through the Chrome browser, but they are not necessary for development.    
 ### 1. Mars uses Node Package Manager (NPM) for managing dependencies. If you don't have Node.js and NPM on your computer, you will need to install Node and NPM comes installed with it. ###
 [Download Node.js](https://nodejs.org/en/download/)  
 ### 2. If you do not have the MARS repo set up on your local machine, you will need to follow the instructions below. Otherwise, fetch any new code from the upstream with 'git fetch upstream' ###
